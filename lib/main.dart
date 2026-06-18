@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// ------------------- Model -------------------
+
 class Mortgage with ChangeNotifier {
   double _amount = 100000.0;
   int _years = 30;
@@ -62,7 +62,7 @@ class Mortgage with ChangeNotifier {
   }
 }
 
-// ------------------- Screen 1: Main / Display -------------------
+
 class MainPage extends StatefulWidget {
   @override
   _MainPageState createState() => _MainPageState();
@@ -150,7 +150,7 @@ class _MainPageState extends State<MainPage> {
   }
 }
 
-// ------------------- Screen 2: Modify Data -------------------
+
 class ModifyPage extends StatefulWidget {
   @override
   _ModifyPageState createState() => _ModifyPageState();
